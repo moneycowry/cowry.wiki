@@ -52,7 +52,7 @@ Substitute it with your own values and without the “<>”s
 
 **Configuration**
 
-7) Now on the VPS, edit the Goldy configuration file:
+7) Now on the VPS, edit configuration file:
 
     `nano ~/.cowry/cowry.conf`
 

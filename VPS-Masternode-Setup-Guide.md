@@ -32,9 +32,9 @@ The basic reasoning for these requirements is that, you get to keep your COW in 
 
 5) Still on the main computer, go to Tools -> Open Masternode Configuration File. Open the file in Notepad. Then paste:
 
- <Name of Masternode(Use the name you entered earlier for simplicity)> <Unique IP address>:7700 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
+ <Name of Masternode(Use the name you entered earlier for simplicity)> <Unique IP address>:6626 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
 
-Example: MN1 31.14.135.27:7700 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1
+Example: MN1 31.14.135.27:6626 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1
 
 Substitute it with your own values and without the “<>”s
 
@@ -111,7 +111,7 @@ You should see something like:
     {
     “txhash” : “334545645643534534324238908f36ff4456454dfffff51311”,
     “outputidx” : 0,
-    “netaddr” : “45.11.111.111:7700”,
+    “netaddr” : “45.11.111.111:6626”,
     “addr” : “G6fujc45645645445645R7TiCwexx1LA1”,
     “status” : 4,
     “message” : “Masternode successfully started”

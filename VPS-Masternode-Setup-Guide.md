@@ -50,7 +50,7 @@ First
 
 Second
 
-    sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/moneycowry/cowry/releases/download/1.0.0.0/cowry.ubuntu16.04.zip && unzip cowry.ubuntu16.04.zip && ~/cowry/./cowryd
+    sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/moneycowry/cowry/releases/download/1.0.0.0/cowry.ubuntu16.04.zip && unzip cowry.ubuntu16.04.zip && ~/cowry/./cowryd -daemon
 
     
 

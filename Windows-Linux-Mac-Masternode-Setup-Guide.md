@@ -30,7 +30,7 @@ In the Console Debug window enter `masternode outputs` these are your MASTERNODE
 
 Go to Tools -> Open Masternode Configuration File. Open the file in Notepad. Then paste:
 
-`MN yourpublicip:7700 yourprivatekeygeneratedearlier txhash outputidx` and replace yourpublicip, yourprivatekeygeneratedearlier, txhash and outputidx.
+`MN yourpublicip:6626 yourprivatekeygeneratedearlier txhash outputidx` and replace yourpublicip, yourprivatekeygeneratedearlier, txhash and outputidx.
 
 It should look like:
 

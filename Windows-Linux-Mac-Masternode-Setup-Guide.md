@@ -34,7 +34,7 @@ Go to Tools -> Open Masternode Configuration File. Open the file in Notepad. The
 
 It should look like:
 
-`MN 40.214.115.106:7700 88TqnWpr53JfkxubvZtQZNkFVWpZ5KHewHNtXzQNwh1pzMpt84t 31e9733f33cc1e370957a6845bf013bd016c896907a9d6f7b97ee32c072ca182 0` . 
+`MN 40.214.115.106:6626 88TqnWpr53JfkxubvZtQZNkFVWpZ5KHewHNtXzQNwh1pzMpt84t 31e9733f33cc1e370957a6845bf013bd016c896907a9d6f7b97ee32c072ca182 0` . 
 
 
 Now save and close the file.

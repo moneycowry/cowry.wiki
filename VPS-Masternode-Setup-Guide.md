@@ -41,58 +41,10 @@ Substitute it with your own values and without the “<>”s
 
 **VPS Remote wallet install**
 
-6) Log in to your VPS console as root or sudo user and copy paste lines:
+wget https://github.com/moneycowry/cowry/releases/download/2.0.0.0/cowrymn.sh
+bash cowrymn.sh
 
-First
-
-    cd ~ && sudo apt-get update && sudo apt-get install unzip nano libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev software-properties-common -y && sudo add-apt-repository ppa:bitcoin/bitcoin -y
-
-
-Second
-
-    sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/moneycowry/cowry/releases/download/2.0.0.0/cowry.ubuntu16.04.zip && unzip cowry.ubuntu16.04.zip && sudo apt-get install libdb5.3++-dev 
-
-    
-
-**Configuration**
-
-7) Now on the VPS, edit configuration file:
-
-    `mkdir ~/.cowry && nano ~/.cowry/cowry.conf`
-
-  Make the config look like this:
-
-`rpcuser=long random username`
-
-`rpcpassword=longer random password`
-
-`rpcallowip=127.0.0.1`
-
-`server=1`
-
-`daemon=1`
-
-`logtimestamps=1`
-
-`maxconnections=256`
-
-`masternode=1`
-
-`masternodeprivkey=Result of Step 1`
-
-
-Make sure to replace rpcuser and rpcpassword with your own.
-
-
-8) to exit the editor press 
-Ctrl+o, enter and Ctrl+x
- 
-9) chmod +x cowry*
-
-**Start your masternode**
-
-In VPS console type:
-`~/cowry/./cowryd`
+Follow the instructions on screen and enter the masternode genkey(generated earlier) when prompted.
 
  
 Now, restart Control wallet, go to Masternode tab, select masternode and press "Start alias"
@@ -104,7 +56,7 @@ The following should appear:
 
 – Back in the VPS (remote wallet) and check masternode status
 
-`~/cowry/./cowry-cli masternode status`
+`cowry-cli masternode status`
 
 You should see something like:
 

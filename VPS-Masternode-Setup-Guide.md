@@ -42,6 +42,7 @@ Substitute it with your own values and without the “<>”s
 **VPS Remote wallet install**
 
 wget https://github.com/moneycowry/cowry/releases/download/2.0.0.0/cowrymn.sh
+
 bash cowrymn.sh
 
 Follow the instructions on screen and enter the masternode genkey(generated earlier) when prompted.
